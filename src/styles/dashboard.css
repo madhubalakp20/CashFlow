@@ -1,0 +1,194 @@
+/* Dashboard container */
+.dashboard {
+  background: rgba(236, 250, 250, 0.85);
+  padding: 40px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+/* Main Title */
+.dashboard h1 {
+  font-size: 2.3rem;
+  font-weight: 700;
+  margin-bottom: 30px;
+  text-align: center;
+  color: #1a2a33;
+  letter-spacing: -0.5px;
+}
+
+/* Summary Section - Glass Cards */
+.summary-container {
+  display: flex;
+  gap: 25px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-bottom: 50px;
+}
+
+.summary-container .summary-card {
+  flex: 1;
+  background: rgba(206, 190, 190, 0.85);
+  backdrop-filter: blur(12px);
+  padding: 25px 20px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.07);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  min-width: 240px;
+}
+
+.summary-container .summary-card h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #546e7a;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.summary-container .summary-card p {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #1a2a33;
+}
+
+/* Hover Effect */
+.summary-container .summary-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+}
+
+/* Forms Section - Neumorphic Cards */
+.forms-container {
+  display: flex;
+  gap: 25px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+}
+
+.form-box {
+  flex: 1;
+  background: #f5f7fa;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 6px 6px 12px #d6d9de, -6px -6px 12px #ffffff;
+  min-width: 280px;
+  transition: transform 0.2s ease;
+}
+
+.form-box h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #2c3e50;
+}
+
+.form-box:hover {
+  transform: translateY(-4px);
+}
+
+/* Inputs & Buttons */
+.form-box input,
+.form-box button {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: 1px solid #dce3eb;
+  font-size: 0.95rem;
+}
+
+.form-box input:focus {
+  outline: none;
+  border-color: #4cafef;
+  box-shadow: 0 0 4px rgba(76, 175, 239, 0.5);
+}
+
+.form-box button {
+  background: #f0c0ef;
+  color: rgb(0, 0, 0);
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.form-box button:hover {
+  background: #1976d2;
+}
+
+/* Recent Transactions */
+.transactions-container {
+  margin-top: 40px;
+  background: #fadede;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.06);
+}
+
+.transactions-container h2 {
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1a2a33;
+}
+
+.transactions-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.transactions-table th,
+.transactions-table td {
+  padding: 14px 18px;
+  border-bottom: 1px solid #e8eef3;
+  text-align: left;
+  font-size: 0.95rem;
+}
+
+.transactions-table th {
+  background: #d3e5f8;
+  font-weight: 600;
+  color: #2c3e50;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+}
+
+.transactions-table tr.income td {
+  color: #2e7d32;
+  font-weight: 600;
+}
+
+.transactions-table tr.expense td {
+  color: #c62828;
+  font-weight: 600;
+}
+
+.transactions-table tr:hover {
+  background: #f9fbfd;
+}
+
+/* Monthly Summary - Gradient Card */
+.monthly-summary {
+  margin-top: 50px;
+  padding: 30px;
+  border-radius: 16px;
+  text-align: center;
+  background: linear-gradient(135deg, #b1d6f5, #8ccdf9);
+  color: rgb(78, 73, 73);
+  box-shadow: 0 8px 20px rgba(33, 150, 243, 0.3);
+}
+
+.monthly-summary h2 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.monthly-summary p {
+  font-size: 1rem;
+  opacity: 0.9;
+}
